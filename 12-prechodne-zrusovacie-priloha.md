@@ -316,7 +316,7 @@ Ide o ustanovenie s uplynutou lehotou, ktoré má len historický význam.
 
 Prechodné ustanovenie účinné od 1. januára 2013 určovalo, že v roku 2013 patrí prokurátorovi Úradu špeciálnej prokuratúry funkčný príplatok podľa § 98a vo výške funkčného príplatku priznaného v roku 2012. Išlo o zmrazenie výšky príplatku na úrovni predchádzajúceho roka.
 
-Ustanovenie § 98a, na ktoré odkazuje, nie je v komentovanom znení obsiahnutý; jeho obsah tak z platného textu nemožno zistiť. Podľa § 265zf navyše oprávnenie vykonávať funkcie v Úrade špeciálnej prokuratúry zaniklo najneskôr 19. marca 2024.
+Ustanovenie § 98a, na ktoré odkazuje, nie je v komentovanom znení obsiahnuté; jeho obsah tak z platného textu nemožno zistiť. Podľa § 265zf navyše oprávnenie vykonávať funkcie v Úrade špeciálnej prokuratúry zaniklo najneskôr 19. marca 2024.
 
 Ustanovenie sa týkalo výlučne roka 2013 a jeho obsah sa uplynutím tohto roka vyčerpal. Rovnaké riešenie zákonodarca použil pre roky 2014 a 2015 (§ 265l a 265t).
 
@@ -450,7 +450,7 @@ Odkazy na § 192 a § 212 sa vzťahujú na znenie účinné v tom čase; v komen
 
 Prechodné ustanovenie účinné od 1. januára 2015 opakuje pre rok 2015 pravidlo § 265k a 265l: prokurátorovi Úradu špeciálnej prokuratúry patril funkčný príplatok podľa § 98a vo výške funkčného príplatku priznaného v roku 2012. Výška príplatku tak zostala zmrazená na úrovni roku 2012 tri roky po sebe.
 
-Ustanovenie § 98a nie je v komentovanom znení obsiahnutý. Vzhľadom na zánik oprávnení v Úrade špeciálnej prokuratúry k 19. marcu 2024 (§ 265zf) a na časové obmedzenie na rok 2015 ide o ustanovenie, ktoré stratilo akýkoľvek aktuálny normatívny obsah a má len historický význam.
+Ustanovenie § 98a nie je v komentovanom znení obsiahnuté. Vzhľadom na zánik oprávnení v Úrade špeciálnej prokuratúry k 19. marcu 2024 (§ 265zf) a na časové obmedzenie na rok 2015 ide o ustanovenie, ktoré stratilo akýkoľvek aktuálny normatívny obsah a má len historický význam.
 
 #### Prechodné ustanovenia k úpravám účinným od 1. januára 2016
 
