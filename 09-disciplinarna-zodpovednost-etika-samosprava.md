@@ -50,6 +50,11 @@ Odsek 3 vymedzuje vzťah k trestným činom a priestupkom: konanie, ktoré je tr
 
 Príklad: Prokurátor, ktorý na sociálnej sieti zosmiešňuje obeť trestného činu vo veci, ktorú vybavuje, sa môže dopustiť disciplinárneho previnenia podľa písmen b) aj c).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/6/2022](https://www.nssud.sk/rozhodovacia-cinnost/) — 24. 1. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-6-2022.md)
+  > „Disciplinárny senát zároveň zdôrazňuje, že aj nesplnenie administratívnej úlohy môže byť spojené s vyvodzovaním disciplinárnej zodpovednosti u prokurátora, ak by disciplinárny navrhovateľ preukázal nastúpenie materiálneho znaku disciplinárneho previnenia spočívajúceho v škodlivosti konania prokurátora. Škodlivosť však nemožno automaticky prezumovať a vo vzťahu ku skutku 4 ju disciplinárny navrhovateľ v rámci vykonaného dokazovania nepreukázal.“
+
 ### § 189 — Disciplinárne opatrenia
 
 **Znenie predpisu:**
@@ -87,6 +92,11 @@ Za závažné disciplinárne previnenie (ods. 2) možno uložiť zníženie zák
 Odsek 3 obmedzuje opatrenia voči generálnemu prokurátorovi na pokarhanie a zníženie platu. Ak disciplinárne konanie zistí, že generálny prokurátor spáchal čin nezlučiteľný s jeho funkciou, národná rada môže navrhnúť prezidentovi jeho odvolanie.
 
 Odsek 4 upravuje európskeho delegovaného prokurátora: na uloženie opatrenia z dôvodov súvisiacich s jeho povinnosťami podľa nariadenia sa vyžaduje predchádzajúci súhlas hlavného európskeho prokurátora; v ostatných prípadoch má disciplinárny senát voči nemu informačnú povinnosť. Pri nesúhlase môže predseda senátu požiadať o preskúmanie kolégium.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/20/2021](https://obcan.justice.sk/content/public/item/e73ee03d-c7c2-4e58-a540-469122cb3ff0) — 20. 5. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-20-2021.md)
+  > „Keďže disciplinárny súdny poriadok neumožňuje pri uznaní viny upustiť od potrestania, došiel disciplinárny senát k záveru, že primeraným disciplinárnym opatrením v danom prípade bude v zmysle § 189 ods. 1 písm. a) zákona č. 154/2001 Z.z. o prokurátoroch a právnych čakateľoch prokuratúry, uloženie písomného pokarhania.“
 
 #### Ukladanie disciplinárnych opatrení za disciplinárne previnenie
 
@@ -194,6 +204,11 @@ Odsek 3 viaže zahladenie na vykonanie opatrenia: ak sa výkon opatrenia do uply
 
 Zahladenie má významné dôsledky: na prokurátora sa po ňom nehľadí ako na disciplinárne trestaného, čo sa prejaví napríklad pri posudzovaní opätovného previnenia (§ 189 ods. 1 písm. b – dlhšie zníženie platu pri opätovnom previnení „pred zahladením“), pri hodnotení vo výberovom konaní (§ 31) či pri výbere opatrenia (§ 191 ods. 1 – doterajšie správanie). Zahladenie však nemá vplyv na už nastalé služobnoprávne následky, napríklad na zánik služobného pomeru pri zbavení funkcie.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/20/2021](https://obcan.justice.sk/content/public/item/e73ee03d-c7c2-4e58-a540-469122cb3ff0) — 20. 5. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-20-2021.md)
+  > „Vzhľadom na to, že takýto pohovor predstavuje disciplinárne opatrenie sui generis, bolo potrebné skúmať, či došlo k jeho zahladeniu. Keďže znenie § 215 zákona č. 154/2001 Z.z. o prokurátoroch a právnych čakateľoch prokuratúry upravujúce zahľadenie disciplinárnych opatrení, zahľadenie pohovoru nerieši, disciplinárny senát aplikujúc zásadu in dubio pro reo došiel k záveru, že pohovor sa zahladzuje už svojim vykonaním“
+
 #### TRETÍ DIEL — SPOLOČNÉ USTANOVENIA PRE DISCIPLINÁRNE KONANIE
 
 ### § 216
@@ -209,6 +224,15 @@ Ustanovenie zavádza primerané použitie prvej časti Trestného zákona (všeo
 Disciplinárna zodpovednosť má trestnoprávny charakter v širšom zmysle, a preto sa na ňu uplatnia všeobecné inštitúty trestného práva – napríklad pojmy úmyslu a nedbanlivosti, okolnosti vylučujúce protiprávnosť (krajná núdza, nutná obrana), vývinové štádiá, pokračovanie v konaní, pravidlá o súbehu a o ukladaní sankcií. Zákon tým vypĺňa medzery v hmotnoprávnej úprave jedenástej hlavy.
 
 Výhrada „ak tento zákon neustanovuje inak“ znamená, že osobitné pravidlá zákona majú prednosť – napríklad premlčacie lehoty (§ 194), zahladenie (§ 215) a časová pôsobnosť (§ 217). Výhrada „ak z povahy veci nevyplýva niečo iné“ vylučuje použitie inštitútov, ktoré sú viazané na trestný proces alebo na tresty neaplikovateľné v disciplinárnom práve.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/7/2023](https://obcan.justice.sk/content/public/item/27081271-169d-418f-8551-af1d36ca04fc) — 6. 9. 2024, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-7-2023.md)
+  > „V prerokúvanej veci sú jednotlivé disciplinárne previnenia pod I A 1 až 21, I B 1 až 21, I C 1 až 6 a D výroku vo viacčinnom súbehu, preto sa za ne za použitia § 41 ods. 1 Tr. zák. v spojení s § 216 zákona č. 154/2001 Z. z. musí uložiť úhrnné disciplinárne opatrenie podľa toho ustanovenia, ktoré sa vzťahuje na najprísnejšie trestné disciplinárne previnenie. Pretože všetky skutky sú disciplinárnymi previneniami len podľa § 188 ods. 1 písm. a) cit. zák., sú všetky rovnako prísne trestné a za všetky sa musí uložiť úhrnné disciplinárne opatrenie podľa citovaného § 189 ods. 1 písm. a) uvedeného zákona.“
+- *NSS SR* [31D/6/2025](https://obcan.justice.sk/content/public/item/f6756e74-dc49-450a-bd75-9eabbf241fd0) — 8. 12. 2025, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-6-2025.md)
+  > „Zmyslom disciplinárneho opatrenia uloženého v tomto disciplinárnom konaní má byť podľa súdu v prvom rade upozornenie prokurátora na to, že plnenie jeho povinností je nedostatočné, a dať mu priestor na nápravu. Preto by uloženie zbavenia funkcie prokurátora prichádzalo do úvahy len v prípade celkom zjavnej nespôsobilosti na výkon funkcie.“
+  >
+  > „Zbavenie funkcie prokurátora nemožno odôvodniť ochranou spoločnosti v zmysle § 34 ods. 1 Tr. zák. Toto ustanovenie sa totiž primárne vzťahuje na trest odňatia slobody, a preto sa svojou povahou nehodí na disciplinárnu zodpovednosť“
 
 ### § 217
 
@@ -269,6 +293,12 @@ Odsek 2 ustanovuje záväznosť stanoviska pre navrhovateľa. Ak etická komisia
 Odsek 3 umožňuje komisii posudzovať etické otázky aj bez návrhu – môže tak preventívne formulovať štandardy. Odsek 4 vyžaduje písomnú formu a odôvodnenie každého stanoviska a odporúčania.
 
 Odsek 5 upravuje hlasovanie: stanovisko alebo odporúčanie prijíma dvojtretinová väčšina všetkých členov (pri deviatich členoch šesť hlasov). Člen, ktorý hlasoval proti, môže predložiť separátne stanovisko, ktoré sa doručuje a zverejňuje rovnako ako stanovisko komisie.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/12/2024](https://obcan.justice.sk/content/public/item/ed79863e-333f-4bd8-b52a-abddaab86e67) — 22. 1. 2026, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-12-2024.md)
+  > „Na námietku disciplinárne obvineného o tom, že po formálnej stránke bol návrh podaný v rozpore s ust. § 217b ods. 1 zákona č. 154/2001 Z. z. o prokurátoroch a právnych čakateľoch prokuratúry, kedy zákon explicitne vyžaduje stanovisko Etickej komisie (v prípade etických skutkoch) pred podaním návrhu a toto stanovisko je pre disc. navrhovateľa záväzné disciplinárny senát uvádza, že návrh bol podaný v súlade s ust. § 19 ods. 1 a ods. 2 zákona č. 132/2021 Z. z. o Disciplinárnom poriadku Najvyššieho správneho súdu Slovenskej republiky, obsahoval všetky relevantné náležitosti a tento namietaný nedostatok nespôsobuje jeho vady, resp. nekonštituuje procesnú prekážku konania v predmetnej disciplinárnej veci.“
+  *Poznámka:* Označenie „č. 132/2021 Z. z.“ v texte rozhodnutia zrejme mieni disciplinárny súdny poriadok č. 432/2021 Z. z.
 
 ### § 217c
 

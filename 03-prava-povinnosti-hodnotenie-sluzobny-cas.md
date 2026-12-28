@@ -44,6 +44,11 @@ Odsek 2 zakladá právo na ochranu osoby, blízkych osôb a obydlia v odôvodnen
 
 Odsek 4 je ochranou oznamovateľa vo vnútri prokuratúry: prokurátor nesmie byť postihovaný za podanie sťažnosti, žaloby, trestného oznámenia alebo iného oznámenia o protispoločenskej činnosti na iného prokurátora.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [32D/20/2021](https://obcan.justice.sk/content/public/item/e73ee03d-c7c2-4e58-a540-469122cb3ff0) — 20. 5. 2022, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-32D-20-2021.md)
+  > „Tieto výnimky vyplývajú predovšetkým zo znenia vety za bodkočiarkou v § 26 ods. 1 písm. a) zákona č. 154/2001 Z.z. o prokurátoroch a právnych čakateľoch prokuratúry, podľa ktorého „splnenie pokynu je prokurátor povinný odmietnuť, ak by jeho splnením spáchal trestný čin, priestupok, iný správny delikt alebo disciplinárne previnenie." Vylúčiť však nemožno ani oprávnenie prokurátora odmietnuť splniť pokyn nadriadeného prokurátora v zmysle § 25 ods. 1 písm. d) zákona č. 154/2001 Z.z. o prokurátoroch a právnych čakateľoch prokuratúry a § 6 ods. 3 až 5, 7 zákona č. 153/2001 Z.z. o prokuratúre.“
+
 #### Základné povinnosti prokurátora
 
 ### § 26
@@ -259,6 +264,11 @@ Ustanovenie je zrkadlovým náprotivkom § 29 a vymedzuje základné povinnosti 
 Povinnosť podľa písmena e) má väzbu na disciplinárnu zodpovednosť – vedúci prokurátor patrí k osobám, ktoré môžu iniciovať disciplinárne konanie, a menej závažné nedostatky môže riešiť aj inými prostriedkami, napr. písomným upozornením (porovnaj § 10a ods. 1 a § 251a pri právnych čakateľoch). Zanedbanie týchto povinností môže byť samo osebe disciplinárnym previnením vedúceho prokurátora, za ktoré možno uložiť aj odvolanie z funkcie vedúceho prokurátora (§ 189 ods. 2 písm. b, § 23).
 
 Povinnosť podľa písmena c) súvisí s právom prokurátorov na podmienky prehlbovania kvalifikácie (§ 25 ods. 1 písm. c, § 80) a s povinnosťou služobného úradu zabezpečiť služobné prostredie (§ 147). Vedúci prokurátor je zároveň autorom podkladov pre hodnotenie prokurátora (§ 31 ods. 2).
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [31D/23/2022](https://obcan.justice.sk/content/public/item/cfd93e50-3954-451e-9f3a-586b0dcb4b03) — 3. 10. 2023, rozhodnutie · [karta rozhodnutia](judikatura/NSS-SR-31D-23-2022.md)
+  > „Podľa § 5 písm. d) zákona č. 153/2001 Z. z. je totiž prokurátor povinný postupovať pri plnení svojich úloh iniciatívne; zodpovedá to napokon tzv. monokratickému princípu, podľa ktorého je za plnenie úloh prokuratúry vždy zodpovedný „prokurátor“, nie „prokuratúra“ ako taká. Ani povinnosť vedúceho prokurátora vytvárať podriadeným prokurátorom priaznivé podmienky podľa § 30 písm. c) zákona č. 154/2001 Z. z. nemožno interpretovať tak, že vedúci prokurátor má namiesto nich sám (resp. prostredníctvom iných osôb) sledovať plnenie lehôt na vykonanie zákonných úkonov. To by totiž v podstate popieralo zodpovednosť jednotlivého prokurátora za plnenie svojich vlastných úloh v zmysle § 26 cit. zák.“
 
 #### ŠTVRTÁ HLAVA — HODNOTENIE PROKURÁTORA
 

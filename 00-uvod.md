@@ -67,7 +67,7 @@ Nasleduje Čl. V o účinnosti a príloha so zoznamom preberaných aktov Európs
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od 1. 8. 2025) a overené kontrolným súčtom SHA-256; znenie sa necituje skrátene ani s elipsami. Poznámky pod čiarou sú uvedené pri príslušných jednotkách tak, ako ich obsahuje zdroj. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný text alebo poznámky. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od 1. 8. 2025) a overené kontrolným súčtom SHA-256; znenie sa necituje skrátene ani s elipsami. Poznámky pod čiarou sú uvedené pri príslušných jednotkách tak, ako ich obsahuje zdroj. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona a jeho poznámok pod čiarou. Iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný text alebo poznámky. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady v komentári sú fiktívne a slúžia len na ilustráciu.
 
 ## Licencia
 

@@ -98,6 +98,12 @@ Odsek 3 ustanovuje generálnu prokuratúru za najvyšší služobný úrad s doh
 
 Odsek 5 rieši osobitnú situáciu európskych prokurátorov: v rozsahu, v ktorom to nariadenie neupravuje, je ich služobným úradom generálna prokuratúra, a to vo veciach odmeňovania, sociálneho zabezpečenia, bezpečnostnej previerky, majetkového priznania a ďalších práv a povinností zo služobného pomeru. Tým sa zabezpečuje kontinuita ich vnútroštátneho statusu počas pôsobenia v Európskej prokuratúre.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Sžo/57/2015](https://obcan.justice.sk/content/public/item/64b711a6-c200-46ea-bad8-af34300891b4) — 30. 3. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-8Sžo-57-2015.md)
+  > „Vychádzajúc zo skutočnosti, že súčasná platná právna úprava ukladá Najvyššiemu služobnému úradu, ktorým je v zmysle § 3 ods. 3 zákona č. 154/2001 Z. z. Generálna prokuratúra Slovenskej republiky zverejniť a priebežne aktualizovať menný zoznam prokurátorov na svojom webovom sídle, dospel odvolací súd k záveru, že je nevyhnutné postupovať tak, že povinná osoba informáciu o mene, priezvisku a služobnom zaradení prokurátorov Generálnej prokuratúry Slovenskej republiky, hoci nie sú vymenovaní do funkcie vedúceho prokurátora, žiadateľovi o informáciu sprístupní, keďže došlo k prijatiu osobitného zákona ustanovujúceho povinnosť sprístupniť osobné údaje fyzickej osoby, ktoré sú spracúvané v informačnom systéme (§ 9 ods. 2 zákona o slobode informácií).“
+  *Poznámka:* Povinnosť zverejňovať menný zoznam prokurátorov bola do § 3 doplnená (ods. 4) zákonom č. 401/2015 Z. z. s účinnosťou od 1. 1. 2016.
+
 ### § 4 — Vedúci služobného úradu a vedúci prokurátor
 
 **Znenie predpisu:**

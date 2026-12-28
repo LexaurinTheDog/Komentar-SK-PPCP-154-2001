@@ -1,0 +1,19 @@
+# Judikatúra citovaná v komentári (PPCP-154-2001)
+
+Tento priečinok obsahuje rozhodnutia citované v komentári — 7 rozhodnutí, 9 citácií pri 8 z 296 komentovaných ustanovení.
+
+**Metóda:** Judikatúra pochádza výhradne z miestnych zdrojov (lokálne kópie rozhodnutí Najvyššieho súdu SR a Najvyššieho správneho súdu SR). Citované sú doslovné pasáže z odôvodnenia; pri rozhodnutiach so zverejnenou právnou vetou je uvedená aj tá. Pri každom rozhodnutí je odkaz na znenie predpisu účinné ku dňu rozhodnutia — staršie rozhodnutia mohli vychádzať z odlišného znenia. Platí zásada: radšej neuviesť nič, než uviesť nepriliehavé alebo neisté — ustanovenia bez vhodnej judikatúry v miestnych zdrojoch preto žiadnu citáciu nemajú.
+
+| Súd | Sp. zn. | Dátum | Forma | Citované pri | Súbor |
+|---|---|---|---|---|---|
+| NS SR | [8Sžo/57/2015](NS-SR-8Sžo-57-2015.md) | 30. 3. 2017 | rozsudok | § 3 | [NS-SR-8Sžo-57-2015.md](NS-SR-8Sžo-57-2015.md) |
+| NSS SR | [31D/23/2022](NSS-SR-31D-23-2022.md) | 3. 10. 2023 | rozhodnutie | § 30 | [NSS-SR-31D-23-2022.md](NSS-SR-31D-23-2022.md) |
+| NSS SR | [31D/6/2025](NSS-SR-31D-6-2025.md) | 8. 12. 2025 | rozhodnutie | § 216 | [NSS-SR-31D-6-2025.md](NSS-SR-31D-6-2025.md) |
+| NSS SR | [31D/7/2023](NSS-SR-31D-7-2023.md) | 6. 9. 2024 | rozhodnutie | § 216 | [NSS-SR-31D-7-2023.md](NSS-SR-31D-7-2023.md) |
+| NSS SR | [32D/12/2024](NSS-SR-32D-12-2024.md) | 22. 1. 2026 | rozhodnutie | § 217b | [NSS-SR-32D-12-2024.md](NSS-SR-32D-12-2024.md) |
+| NSS SR | [32D/20/2021](NSS-SR-32D-20-2021.md) | 20. 5. 2022 | rozhodnutie | § 189; § 25; § 215 | [NSS-SR-32D-20-2021.md](NSS-SR-32D-20-2021.md) |
+| NSS SR | [32D/6/2022](NSS-SR-32D-6-2022.md) | 24. 1. 2024 | rozhodnutie | § 188 | [NSS-SR-32D-6-2022.md](NSS-SR-32D-6-2022.md) |
+
+**Ustanovenia bez judikatúry z miestnych zdrojov (286):** § 1, § 2, § 4, § 5, § 6, § 7, § 7a, § 8, § 9, § 9a, § 9b, § 9c, § 10, § 10a, § 11, § 12, § 13, § 14, § 15, § 16, § 17, § 18, § 19, § 20, § 21, § 21a, § 22, § 23, § 24, § 26, § 27, § 28, § 29, § 31, § 32, § 33, § 34, § 35, § 36, § 37, § 38, § 39, § 40, § 41, § 42, § 43, § 44, § 44a, § 45, § 46, § 47, § 48, § 49, § 50, § 51, § 52, § 53, § 54, § 55, § 56, § 57, § 58, § 59, § 60, § 61, § 62, § 63, § 64, § 65, § 66, § 67, § 68, § 69, § 70, § 71, § 72, § 73, § 74, § 75, § 76, § 77, § 78, § 79, § 80, § 81, § 82, § 83, § 84, § 85, § 86, § 87, § 88, § 89, § 90, § 91, § 92, § 92a, § 93, § 94, § 95, § 96, § 97, § 98, § 99, § 100, § 101, § 102, § 103, § 103a, § 103b, § 103c, § 103d, § 104, § 105, § 106, § 107, § 108, § 109, § 110, § 111, § 112, § 113, § 116, § 117, § 118, § 119, § 120, § 121, § 122, § 123, § 125, § 126, § 127, § 128, § 131, § 132, § 133, § 134, § 135, § 136, § 137, § 137a, § 138, § 140, § 141, § 142, § 143, § 145, § 146, § 147, § 148, § 149, § 150, § 151, § 152, § 153, § 154, § 155, § 156, § 157, § 158, § 159, § 160, § 161, § 162, § 163, § 164, § 165, § 166, § 167, § 168, § 169, § 170, § 171, § 172, § 173, § 174, § 175, § 176, § 177, § 178, § 179, § 180, § 181, § 182, § 183, § 184, § 185, § 186, § 187, § 190, § 191, § 194, § 195, § 217, § 217a, § 217c, § 217d, § 218, § 219, § 220, § 221, § 222, § 223, § 224, § 225, § 226, § 226a, § 227, § 227a, § 228, § 229, § 230, § 231, § 232, § 233, § 234, § 235, § 236, § 237, § 238, § 239, § 240, § 241, § 242, § 243, § 244, § 245, § 246, § 247, § 248, § 249, § 250, § 251, § 251a, § 251b, § 252, § 253, § 254, § 255, § 256, § 257, § 258, § 258a, § 259, § 261, § 261a, § 262, § 263, § 263a, § 263b, § 264, § 265, § 265a, § 265a, § 265b, § 265c, § 265d, § 265e, § 265f, § 265g, § 265h, § 265i, § 265j, § 265k, § 265l, § 265m, § 265n, § 265o, § 265p, § 265r, § 265s, § 265t, § 265u, § 265v, § 265x, § 265y, § 265z, § 265za, § 265zb, § 265zc, § 265zd, § 265ze, § 265zf, § 266, § 266a
+
+Ďalších 2 ustanovení s kandidátmi v miestnom indexe bude preskúmaných v ďalšom kole.
